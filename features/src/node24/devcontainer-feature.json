@@ -1,7 +1,7 @@
 {
   "id": "node24",
   "name": "node24",
-  "version": "2026.10.25",
+  "version": "2026.12.9",
   "containerEnv": {
     "PATH": "/opt/node24/bin:$PATH"
   },
@@ -10,25 +10,25 @@
       "dependencies": [
         {
           "name": "node",
-          "version": "24.22.1",
+          "version": "24.23.0",
           "hint": "tags/v?24\\.[0-9]+(\\.[0-9]+)?",
           "repository": "github.com/nodejs/node",
           "artifacts": [
             {
               "architecture": "amd64",
               "url": "https://nodejs.org/dist/v${VERSION}/node-v${VERSION}-linux-x64.tar.xz",
-              "checksum": "6c172a9ab6718f7b801fb5a7bd486af2ee5e32758086a04b84fcce2aa77095e6"
+              "checksum": "2fc22187ff0f84142061112bb34fa8e1f5161172f0735b8aa98ba45917fa2369"
             },
             {
               "architecture": "arm64",
               "url": "https://nodejs.org/dist/v${VERSION}/node-v${VERSION}-linux-arm64.tar.xz",
-              "checksum": "dbabf7a1cbf947e6059ffad2c27b80041db97dea1e553b62afdee7f13fca336e"
+              "checksum": "2887a787e600588c0bac69748f8544b5627aff1e6957634225e6f59940297d7b"
             }
           ]
         },
         {
           "name": "npm",
-          "version": "12.2.1",
+          "version": "12.2.3",
           "hint": "tags/v?[0-9]+\\.[0-9]+(\\.[0-9]+)?",
           "repository": "github.com/npm/cli"
         }
