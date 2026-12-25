@@ -1,7 +1,7 @@
 {
   "id": "rust",
   "name": "rust",
-  "version": "2026.10.25",
+  "version": "2026.12.25",
   "containerEnv": {
     "PATH": "/opt/rust/bin:$PATH"
   },
@@ -13,32 +13,32 @@
       "dependencies": [
         {
           "name": "rust",
-          "version": "1.99.1",
+          "version": "1.101.0",
           "hint": "tags/v?[0-9]+\\.[0-9]+(\\.[0-9]+)?",
           "repository": "github.com/rust-lang/rust",
           "artifacts": [
             {
               "architecture": "amd64",
               "url": "https://static.rust-lang.org/dist/rust-${VERSION}-x86_64-unknown-linux-gnu.tar.xz",
-              "checksum": "231fcae47ee950621374725b5fc3b5441d2fbda2955ac45dd7dc816d8876cfe7"
+              "checksum": "1ca5a637c974ee38f38baf6d2bc697d87dc9c221579982d00b44a179f67a8858"
             },
             {
               "architecture": "arm64",
               "url": "https://static.rust-lang.org/dist/rust-${VERSION}-aarch64-unknown-linux-gnu.tar.xz",
-              "checksum": "a48fb1e853be56ce9b8e2751f5464dbd5e16440cd81e237920f3a5e7e806333e"
+              "checksum": "e220bb96590b2916669dc431dda267366907fdedfc5a9e6877cf47cb70e93d17"
             }
           ]
         },
         {
           "name": "rust-src",
-          "version": "1.99.1",
+          "version": "1.101.0",
           "hint": "tags/v?[0-9]+\\.[0-9]+(\\.[0-9]+)?",
           "repository": "github.com/rust-lang/rust",
           "artifacts": [
             {
               "architecture": "universal",
               "url": "https://github.com/rust-lang/rust/archive/refs/tags/${VERSION}.tar.gz",
-              "checksum": "4c4f8abc8342b5bd5aaa17b300aa930a037d23263f0eeac750e362c5291c864e"
+              "checksum": "f76f891f5ab1c985e200f116485fddc91c8aca0497c8ad66b46e7bacd0b83345"
             }
           ]
         }
